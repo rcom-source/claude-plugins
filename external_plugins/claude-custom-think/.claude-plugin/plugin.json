@@ -1,0 +1,12 @@
+{
+  "name": "claude-custom-think",
+  "description": "Custom thinking indicators for Claude Code — pick from themed word categories like Cats, Space, Coffee, World Thank Yous, and more",
+  "author": {
+    "name": "Claude Custom Think"
+  },
+  "homepage": "https://github.com/rcom-source/Claude-Custom-Think",
+  "source": {
+    "type": "github",
+    "repo": "rcom-source/Claude-Custom-Think"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rcom-plugins",
+  "description": "Custom plugins for Claude Code",
+  "owner": {
+    "name": "rcom-source"
+  },
+  "plugins": [
+    {
+      "name": "claude-custom-think",
+      "description": "Custom thinking indicators — pick from themed word categories like Cats, Space, Coffee, World Thank Yous, and more",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rcom-source/Claude-Custom-Think.git"
+      },
+      "homepage": "https://github.com/rcom-source/Claude-Custom-Think"
+    }
+  ]
+}

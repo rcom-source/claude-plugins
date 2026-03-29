@@ -13,10 +13,10 @@
       "category": "productivity",
       "source": {
         "source": "url",
-        "url": "https://github.com/rcom-source/Claude-Custom-Think.git",
-        "sha": "f607a30e7a32af0e827786f18ec4772b3a8e8089"
+        "url": "https://github.com/rcom-source/custom-think-cli.git",
+        "sha": "8cf423f502f2a17354d16cecbb9ca23b9d65d33c"
       },
-      "homepage": "https://github.com/rcom-source/Claude-Custom-Think"
+      "homepage": "https://github.com/rcom-source/custom-think-cli"
     }
   ]
 }
